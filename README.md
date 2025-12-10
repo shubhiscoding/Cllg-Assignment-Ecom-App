@@ -1,6 +1,8 @@
-# Welcome to your Expo app 👋
+# Mini E-Commerce App 🛒
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A simple e-commerce mobile application built with [Expo](https://expo.dev) and React Native.
+
+> **Note:** This is a college assignment project and is not actively maintained. It was created for educational purposes only.
 
 ## Get started
 
